@@ -270,6 +270,10 @@
       html { scroll-behavior: auto; }
       *, *::before, *::after { animation: none !important; transition: none !important; }
     }
+    /* Land higher after clicking a button */
+    section[id] { scroll-margin-top: calc(88px - clamp(4.5rem, 10vh, 7.5rem)); }
+    #contact { scroll-margin-top: 64px; justify-content: flex-start; padding-top: 2.5rem; }
+    .contact-link.cv-download-btn { scroll-margin: 0 0 30vh; }
   </style>
   <script>document.documentElement.classList.add("js");</script>
 </head>
